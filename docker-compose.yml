@@ -1,0 +1,29 @@
+﻿services:
+  mariadb:
+    image: mariadb:10.11
+    container_name: glpi-db
+    restart: unless-stopped
+    environment:
+      MYSQL_ROOT_PASSWORD: root_password_lab
+      MYSQL_DATABASE: glpidb
+      MYSQL_USER: glpi_user
+      MYSQL_PASSWORD: glpi_password_lab
+    volumes:
+      - glpi_db_data:/var/lib/mysql
+
+  glpi:
+    image: diouxx/glpi:latest
+    container_name: glpi-app
+    restart: unless-stopped
+    ports:
+      - "8080:80"
+    environment:
+      TIMEZONE: America/Sao_Paulo
+    volumes:
+      - glpi_app_data:/var/www/html/glpi
+    depends_on:
+      - mariadb
+
+volumes:
+  glpi_db_data:
+  glpi_app_data:

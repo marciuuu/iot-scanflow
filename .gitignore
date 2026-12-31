@@ -1,0 +1,32 @@
+# Credenciais e variáveis de ambiente
+.env
+.env.*
+!.env.example
+
+# Relatórios de vulnerabilidades, capturas de rede e logs (dados sensíveis)
+*.xml
+*.pcap
+*.pcapng
+*.log
+*.pdf
+*.csv
+
+# Documentos brutos / anexos exportados
+docs/_raw_notion/
+*.docx
+*.xlsx
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+.pytest_cache/
+
+# Sistema / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
