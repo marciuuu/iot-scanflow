@@ -1,6 +1,11 @@
 # IoT ScanFlow
 
-Laboratório prático e esteira de gestão de vulnerabilidades para ambientes IoT e redes industriais de borda (OT/TA), integrando **Greenbone/OpenVAS**, **Python** e **GLPI**.
+# IoT ScanFlow
+
+Laboratório prático e esteira de gestão de vulnerabilidades para ambientes de **TI**, **IoT** e redes industriais de borda (**OT/TA**), integrando Greenbone/OpenVAS, Python e GLPI.
+
+Embora o projeto tenha sido validado inicialmente com foco em ativos IoT e borda OT/TA (onde varreduras ativas exigem controle rígido de escopo), a esteira `vuln2glpi.py` se aplica diretamente a **ambientes de TI corporativos** (servidores Linux/Windows, serviços web, bancos de dados e infraestrutura em geral).
+
 
 O projeto nasceu de um problema operacional comum: scanners de vulnerabilidade geram relatórios extensos (dezenas ou centenas de páginas) que raramente viram ação prática para os times de infraestrutura e automação, além do risco real de derrubar ativos industriais sensíveis quando varreduras ativas são disparadas sem controle de escopo.
 
